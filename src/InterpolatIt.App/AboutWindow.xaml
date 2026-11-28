@@ -12,13 +12,13 @@
             </StackPanel>
         </StackPanel>
 
-        <TextBlock Margin="0,18,0,0" FontWeight="SemiBold" FontSize="15" Text="It started with GTA 6."/>
+        <TextBlock Margin="0,18,0,0" FontWeight="SemiBold" FontSize="15" Text="Interpolate anything, the way you like it."/>
         <TextBlock Margin="0,6,0,0" TextWrapping="Wrap"
                    Text="Big screen, 120 Hz, and thirty frames per second. Thirty. In this economy."/>
         <TextBlock Margin="0,10,0,0" TextWrapping="Wrap"
-                   Text="Waiting for a patch felt slow (about 30 fps slow), so I asked a different question: what if the missing frames simply showed up anyway? One day, one stubborn idea and a suspicious amount of help from GenAI later, this tool was built and tested. It watches a window, imagines the frames in between and slips them in before your eyes can file a complaint."/>
+                   Text="Waiting for somebody else to fix that felt slow (about 30 fps slow), so I asked a different question: what if the missing frames simply showed up anyway? One day, one stubborn idea and a suspicious amount of help from GenAI later, this tool was built and tested. It watches a window, imagines the frames in between and slips them in before your eyes can file a complaint."/>
         <TextBlock Margin="0,10,0,0" TextWrapping="Wrap"
-                   Text="Now it is your turn. Take your favourite low-fps content, be it a console stream, a 24 fps movie or an anime that moves like a slideshow, and give it the smoothness it always deserved. Not just GTA 6. Anything with a window."/>
+                   Text="Now it is your turn. Take anything that moves too slowly for your taste, be it a console stream, a 24 fps movie, an anime that moves like a slideshow or a game stuck at 30, pick x2, x3 or x4 and give it the smoothness it always deserved. If it has a window, it can be interpolated: your content, your screen, your frame rate."/>
         <TextBlock Margin="0,10,0,0" TextWrapping="Wrap" Text="Enjoy!"/>
         <TextBlock Margin="0,10,0,0" FontStyle="Italic" Text="Erik Podt, for the love of high fps"/>
 
@@ -35,6 +35,6 @@
         </StackPanel>
 
         <TextBlock Margin="0,16,0,0" Opacity="0.6" FontSize="11" TextWrapping="Wrap"
-                   Text="Free and open source under the MIT License. The in-between frames are estimated with RIFE (MIT License). Not affiliated with, or endorsed by, any game or its publisher."/>
+                   Text="Free and open source under the MIT License. The in-between frames are estimated with RIFE (MIT License). An independent project, not affiliated with or endorsed by the makers of anything you use it on."/>
     </StackPanel>
 </Window>

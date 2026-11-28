@@ -16,17 +16,18 @@ renders with. Videos, streams, games: if it has a window, it qualifies.
 
 <p align="center">Free and open source under the MIT License.</p>
 
-## It started with GTA 6
+## Interpolate anything, the way you like it
 
 Big screen, 120 Hz, and thirty frames per second. Thirty. In this economy.
 
-Waiting for a patch felt slow (about 30 fps slow), so I asked a different question: what if the missing frames
-simply showed up anyway? One day, one stubborn idea and a suspicious amount of help from GenAI later, this tool
-was built and tested. It watches a window, imagines the frames in between and slips them in before your eyes can
-file a complaint.
+Waiting for somebody else to fix that felt slow (about 30 fps slow), so I asked a different question: what if the
+missing frames simply showed up anyway? One day, one stubborn idea and a suspicious amount of help from GenAI
+later, this tool was built and tested. It watches a window, imagines the frames in between and slips them in
+before your eyes can file a complaint.
 
-Now it is your turn. Take your favourite low-fps content, be it a console stream, a 24 fps movie or an anime that
-moves like a slideshow, and give it the smoothness it always deserved. Not just GTA 6. Anything with a window.
+Now it is your turn. Take anything that moves too slowly for your taste, be it a console stream, a 24 fps movie,
+an anime that moves like a slideshow or a game stuck at 30, pick x2, x3 or x4 and give it the smoothness it
+always deserved. If it has a window, it can be interpolated: your content, your screen, your frame rate.
 
 Enjoy!
 
@@ -240,5 +241,4 @@ and HolyWu, Vortice.Windows (MIT), and Microsoft's .NET (MIT) and Windows ML run
 DirectML (Microsoft's licence terms). The details are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md); the
 installer puts every licence text next to the application.
 
-Not affiliated with, or endorsed by, any game or its publisher. Game titles are mentioned only to say what was
-being played when the idea struck.
+Interpolate-it is an independent project, not affiliated with or endorsed by the makers of anything you use it on.
