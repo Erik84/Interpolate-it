@@ -266,6 +266,15 @@ public sealed class Mp4Recorder : IDisposable
             _ready = true;
             WriteUntilStopped();
             _ready = false;
+            if (Status.Frames == 0)
+            {
+                // No picture ever came (a window that did not change while it was recorded). There is nothing
+                // to finish - asked to, the sink writer answers "no samples were processed" - and nothing worth
+                // keeping: no file is left behind, and the status says "0 frames" without an error.
+                Mf.Release(ref _writer);
+                DeleteUnfinishedFile();
+                return;
+            }
             Mf.Check(Mf.Finalize(_writer), "finish the file");
         }
         catch (DllNotFoundException)
@@ -346,8 +355,25 @@ public sealed class Mp4Recorder : IDisposable
             if (writer != 0)
             {
                 Mf.Release(ref writer);
-                try { File.Delete(Status.Path); }
-                catch (Exception e) when (e is IOException or UnauthorizedAccessException) { }
+                DeleteUnfinishedFile();
+            }
+        }
+    }
+
+    /// <summary>Removes the file of a writer that was let go of without finishing (it may take the writer a
+    /// moment to close it).</summary>
+    private void DeleteUnfinishedFile()
+    {
+        for (int attempt = 0; attempt < 20; attempt++)
+        {
+            try
+            {
+                File.Delete(Status.Path);
+                return;
+            }
+            catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+            {
+                Thread.Sleep(50);
             }
         }
     }

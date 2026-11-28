@@ -189,7 +189,8 @@ Everything is checked against what actually reaches the screen, not against what
 - `tools\test-app.ps1` — the application itself: start, on/off, fps readout, clean-up, recording
   (`-AppPath` tests an installed copy).
 - `tools\test-app-record.ps1` — the application records the pattern twice in one session and the file is
-  checked frame by frame; needs no room on the screen.
+  checked frame by frame; needs no room on the screen. With `-Still` the pattern stands still and each
+  recording must end as "Nothing was recorded." without leaving a file.
 - `tools\InterpolatIt.Bench` — inference and synthesis against golden frames from PyTorch, per backend;
   `--window WxH` for the cost of every stage at a window size, `--record-probe WxH` for the recorder and
   `--enhance-probe WxH` for the clean-up step at a picture size (none of them needs a window).
